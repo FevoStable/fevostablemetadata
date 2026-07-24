@@ -1,0 +1,38 @@
+name: Generate NFT Metadata
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'FevoStable_metadata.csv'
+      - 'generate_metadata.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Run Python Script
+        run: python generate_metadata.py
+
+      - name: Commit Generated Metadata
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          
+          git add metadata/
+          
+          git commit -m "Auto-generate metadata from CSV without extensions" || echo "No changes to commit"
+          git push
