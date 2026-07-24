@@ -1,0 +1,35 @@
+{
+    "name": "FevoStable #170",
+    "description": "FevoStable is a collection of 2,222 NFTs on Stable Mainnet. Collect, trade, and earn exclusive rewards as a holder in the FevoStable ecosystem.",
+    "image": "https://raw.githubusercontent.com/FevoStable/fevostableimage/main/images/170.jpg",
+    "attributes": [
+        {
+            "trait_type": "Background",
+            "value": "Dark Green Gradient"
+        },
+        {
+            "trait_type": "Skin",
+            "value": "Bright Amber"
+        },
+        {
+            "trait_type": "Eyes",
+            "value": "Amber"
+        },
+        {
+            "trait_type": "Scarf",
+            "value": "Ivory Silk"
+        },
+        {
+            "trait_type": "Armor",
+            "value": "Cyber"
+        },
+        {
+            "trait_type": "Neck Module",
+            "value": "Steel Core"
+        },
+        {
+            "trait_type": "Aura / Effect",
+            "value": "Solar Glow"
+        }
+    ]
+}
